@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My colourful website</title>
+        <style>
+         body
+         {
+           font-family: Arial;
+           background-color: #f2f2f2;
+         }
+         .container
+         {
+            display:grid;
+            grid-template-rows: auto auto auto auto;
+            gap: 15px;
+            width: 700px;
+            margin: auto;
+            grid-template-areas:
+            "header"
+            "nav"
+            "image"
+            "content"
+            "sidebar"
+            "footer";
+            background: #bd2323;
+            padding: 15px;
+            border-radius: 10px;
+
+         }
+         .header
+         {  
+            background: #32cbf1;
+            text-align: center;
+            padding: 15px;
+            color:white;
+            font-size: 24px;
+            border-radius:10px;
+
+         }
+         .nav {
+            display: grid;
+            background-color:#6a89cc;
+            color:white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+            
+         }
+         .image{
+            grid-area:image;
+            text-align:center;
+         }
+         .image img
+         {
+           width:100%;
+           height:auto;
+           border-radius:10px;
+         }
+         .content
+         {
+            background:pink;
+            padding: 20px;
+            border-radius:10px;
+         }
+         .sidebar
+         {
+            grid-area:sidebar;
+            background:#72c983;
+            padding:15px;
+            border-radius:10px;
+         }
+         .footer
+         {
+            grid-area:footer;
+            background:#2f3b46;
+            color:white;
+            text-align:center;
+            padding:10px;
+          border-radius: 8px;  
+         }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">My colourful website</div>
+            <div class="nav">
+              Home|About|Gallery|Contact
+            </div>
+            <div class="content">
+            <h2>Welcome!</h2>
+            
+            <p>This webpage uses <bold>CSS Grid</bold>to create a responsive layout.Resize the screen to see the magic!</p>
+            </div>
+             <div class="image">
+                <img src="c:\Users\JOSLIN\Pictures\134eaaa1-006e-4ce5-b46f-fb91a3125a5c.jpg">
+            </div>
+            <div class="sidebar">
+                <h3>sidebar</h3>
+                <p>Extra links or info can go here.</p>
+
+            </div>
+            <div class="footer">
+                <a style="color:azure" href="https://www.formula1.com/">@2026 my Website</a>
+            </div>
+        </div>
+    </body>
+</html>
